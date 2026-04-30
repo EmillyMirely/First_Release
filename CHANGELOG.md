@@ -1,0 +1,1 @@
+# Versão 1.0 - Ajustes de login e cadastro concluídos.
